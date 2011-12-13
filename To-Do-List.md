@@ -1,4 +1,3 @@
-
 # New Features
 * Investigate possibility of prtDataSetHandle
 * prtDataSetBigData
@@ -18,4 +17,4 @@
 * Not enough feature selection methods 
 * Feature selection should have a way that all prtFeatSels can only use their top performing set
 * When plotting algorithms the nameAbbreviation may not be a unique identifier (optimize() has a method for this)
-
+* RVs allow cat() but methods don't account for it. (Don't allow cat, but instead make them cells)
