@@ -1,5 +1,10 @@
-1. Path management - Using prtPath('beta') etc.
-2. RVs part 2 - Non-standard RVs - Custom RVs
-3. RVs part 3 - BRVs
-4. prtDataSetClass Plot and explore changes
-5. ...
+~~Welcome~~
+~~Intro to the PRT - MNIST~~
+~~Example Use - GRSS Dataset~~
+Example Use CIFAR-10
+~~Decisions~~
+~~RVs part 1 - Intro~~
+RVs part 2 - Non-standard RVs - Custom RVs
+RVs part 3 - BRVs
+Path management - Using prtPath('beta') etc.
+prtDataSetClass Plot and explore changes
