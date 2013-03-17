@@ -6,5 +6,5 @@
 * ~~RVs part 1 - Intro~~
 * RVs part 2 - Non-standard RVs - Custom RVs
 * RVs part 3 - BRVs
-* Path management - Using prtPath('beta') etc.
+* ~~Path management - Using prtPath('beta') etc.~~
 * prtDataSetClass Plot and explore changes
