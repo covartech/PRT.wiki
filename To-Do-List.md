@@ -5,6 +5,7 @@
 * Weka interface
 * prtDataSetImage
 * prtDataSetMil
+* http://research.google.com/pubs/pub40814.html Locally Sensitive Hashing tools
 
 
 # Gripes
